@@ -234,6 +234,9 @@ Por favor, leia as [diretrizes de contribuição](CONTRIBUTING.md) antes de envi
 - [Uptrace](https://uptrace.dev/) - APM com OpenTelemetry
 - [Hyperdx](https://github.com/hyperdxio/hyperdx) - Plataforma de observabilidade open-source
 
+#### Monitoramento externo
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - Monitoramento auto-hospedado de disponibilidade, TLS e vencimento de domínios
+
 ### Artigos sobre Observabilidade
 - [My Philosophy on Alerting](https://docs.google.com/document/d/199PqyG3UsyXlwieHaqbGiWVa8eMWi8zzAn0YfcApr8Q/preview) - Rob Ewaschuk
 - [Monitoring Distributed Systems](https://sre.google/sre-book/monitoring-distributed-systems/) - Capítulo do livro SRE
